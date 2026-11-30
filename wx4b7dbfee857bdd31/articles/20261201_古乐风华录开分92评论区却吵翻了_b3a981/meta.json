@@ -1,0 +1,164 @@
+{
+  "wechat_app_id": "wx4b7dbfee857bdd31",
+  "account_name": "沙雕表情集合",
+  "title": "古乐风华录开分9.2，评论区却吵翻了",
+  "digest": "《古乐风华录》开分9.2，评论区却有一拨人喊着弃剧，热度还一路破22000，这瓜我先蹲为敬。",
+  "topic": "《古乐风华录》",
+  "sentiment": "neutral",
+  "session_id": "20261201_003014_962_2rn9n9q8",
+  "created_at": "2026-12-01 01:07:31",
+  "article_form": "news",
+  "word_count": 1124,
+  "image_count": 10,
+  "images": [
+    "img_b6a3bbc2c418.png",
+    "img_40da52df2aa5.png",
+    "img_2ce17e840612.png",
+    "img_bb76b4fb76f4.png",
+    "img_558ff53f3024.png",
+    "img_29c9deabbf0b.png",
+    "img_f5167aab02ba.png",
+    "img_f04ea2b9a5f7.png",
+    "img_260a20b770cc.png",
+    "img_83117f8b74d7.jpg"
+  ],
+  "cover_image": "img_f04ea2b9a5f7.png",
+  "cover_images": [
+    "img_f04ea2b9a5f7.png",
+    "img_260a20b770cc.png",
+    "img_83117f8b74d7.jpg"
+  ],
+  "source_urls": [
+    "https://www.meipian.cn/5revw2we",
+    "https://www.tvmao.com/kanju/byFgamRl/episode",
+    "https://www.sina.cn/media/5746504186",
+    "https://m.weibo.cn/detail/5371106399886063",
+    "http://m.toutiao.com/group/7713804813783401002/",
+    "http://m.toutiao.com/group/7712030379925832246/",
+    "https://cj.sina.com.cn/articles/view/7879776328/1d5abd84806802k1v0",
+    "https://dsj.nrta.gov.cn/tims/site/views/applications/note/noteTable.shanty?id=018a92f097474e7040284e938a6e71a2",
+    "https://m.tvsou.com/article/cabbf7d0fbe0832fdc94/",
+    "https://m.tvsou.com/article/d0f8bf92f1af256f07a9",
+    "http://m.163.com/dy/article/LCVJ1CPV0552RGJF.html",
+    "http://m.toutiao.com/group/7713828825825673770/",
+    "https://tags.sina.com.cn/star_liyitong",
+    "https://m.sohu.com/a/1107806253_122541903/",
+    "https://c.m.163.com/news/a/LD0CM3GO0552J0SG.html",
+    "https://www.tvmao.com/kanju/byFgamRl/episode/0-2",
+    "https://tags.news.sina.com.cn/%E6%9D%8E%E4%B8%80%E6%A1%90",
+    "https://i.maoyan.com/asgard/movie/1369976?_v_=yes",
+    "https://m.sohu.com/a/1108004805_121414896/",
+    "http://news.sohu.com/a/1104048459_122057242",
+    "http://www.chinanews.com.cn/cul/2026/11-26/10738266.shtml",
+    "http://ent.china.com/movie/tv/11015529/20260921/49757421.html",
+    "http://m.163.com/dy/article/LCTU8ATN0517GPPO.html",
+    "http://m.toutiao.com/group/7713409098439606834/",
+    "https://m.baike.com/wiki/%E5%8F%A4%E4%B9%90%E9%A3%8E%E5%8D%8E%E5%BD%95/7249922345723467020",
+    "https://m.sohu.com/a/1107987769_476413/",
+    "https://finance.sina.com.cn/roll/2026-11-26/doc-inkaaiff3673507.shtml.md",
+    "http://m.toutiao.com/group/7712373614780138019/",
+    "http://www.dzwww.com/xinwen/jishixinwen/202611/t20261129_18344418.htm",
+    "https://v.qq.com/x/cover/mzc002001plkc0p/h319884490j.html",
+    "https://m.tvsou.com/article/cf761d4a4a196b6451e6/",
+    "http://m.v.qq.com/x/m/play?cid=mzc002001plkc0p&vid=y3191nwj1y5",
+    "https://c.m.163.com/news/a/LCU6V58T0517BTJ6.html",
+    "https://m.weibo.cn/detail/5371092707315459",
+    "https://c.m.163.com/news/a/LCVJ1CPV0552RGJF.html"
+  ],
+  "write_style": "根据素材写出来幽默风趣",
+  "ai_mode": "ai_model",
+  "has_ad": false,
+  "platform_assets": [
+    "toutiao",
+    "weitoutiao"
+  ],
+  "image_provenance": [
+    {
+      "page": "cover_wx",
+      "file": "/root/.openclaw/workspace/output/20261201_003014_962_2rn9n9q8/wx4b7dbfee857bdd31/magazine_img/cover_wx.png",
+      "source": "/root/.openclaw/workspace/output/20261201_003014_962_2rn9n9q8/downloads/describe_images/net_4.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "cover_toutiao",
+      "file": "/root/.openclaw/workspace/output/20261201_003014_962_2rn9n9q8/wx4b7dbfee857bdd31/magazine_img/cover_toutiao.png",
+      "source": "/root/.openclaw/workspace/output/20261201_003014_962_2rn9n9q8/downloads/describe_images/net_4.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_0",
+      "file": "/root/.openclaw/workspace/output/20261201_003014_962_2rn9n9q8/wx4b7dbfee857bdd31/magazine_img/slot_0.png",
+      "source": "/root/.openclaw/workspace/output/20261201_003014_962_2rn9n9q8/downloads/describe_images/net_26.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_1",
+      "file": "/root/.openclaw/workspace/output/20261201_003014_962_2rn9n9q8/wx4b7dbfee857bdd31/magazine_img/slot_1.png",
+      "source": "/root/.openclaw/workspace/output/20261201_003014_962_2rn9n9q8/downloads/describe_images/net_27.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_2",
+      "file": "/root/.openclaw/workspace/output/20261201_003014_962_2rn9n9q8/wx4b7dbfee857bdd31/magazine_img/slot_2.png",
+      "source": "/root/.openclaw/workspace/output/20261201_003014_962_2rn9n9q8/downloads/describe_images/net_6.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_3",
+      "file": "/root/.openclaw/workspace/output/20261201_003014_962_2rn9n9q8/wx4b7dbfee857bdd31/magazine_img/slot_3.png",
+      "source": "/root/.openclaw/workspace/output/20261201_003014_962_2rn9n9q8/downloads/describe_images/net_21.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_4",
+      "file": "/root/.openclaw/workspace/output/20261201_003014_962_2rn9n9q8/wx4b7dbfee857bdd31/magazine_img/slot_4.png",
+      "source": "/root/.openclaw/workspace/output/20261201_003014_962_2rn9n9q8/downloads/describe_images/net_12.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_5",
+      "file": "/root/.openclaw/workspace/output/20261201_003014_962_2rn9n9q8/wx4b7dbfee857bdd31/magazine_img/slot_5.png",
+      "source": "/root/.openclaw/workspace/output/20261201_003014_962_2rn9n9q8/downloads/describe_images/net_13.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_6",
+      "file": "/root/.openclaw/workspace/output/20261201_003014_962_2rn9n9q8/wx4b7dbfee857bdd31/magazine_img/slot_6.png",
+      "source": "/root/.openclaw/workspace/output/20261201_003014_962_2rn9n9q8/downloads/describe_images/net_4.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    }
+  ],
+  "wechat_draft": {
+    "news": {
+      "media_id": "mfTq-eT-Vi2A9-HSfowcPHBAnBN21O4RcFwKDoKeCn75vc-DpjsID_KQBrcAxY7Q",
+      "published": false
+    }
+  }
+}
