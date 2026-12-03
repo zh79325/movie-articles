@@ -1,0 +1,160 @@
+{
+  "wechat_app_id": "wx4b7dbfee857bdd31",
+  "account_name": "沙雕表情集合",
+  "title": "《风生水起》开分9.3，口碑却吵成两派",
+  "digest": "《风生水起》开播两天开分9.3，热度还在往上蹿，评论区却先吵起来了。",
+  "topic": "《风生水起》",
+  "sentiment": "neutral",
+  "session_id": "20261204_003016_244_e9qomqve",
+  "created_at": "2026-12-04 01:22:42",
+  "article_form": "news",
+  "word_count": 1249,
+  "image_count": 9,
+  "images": [
+    "img_83a1fa052ad9.png",
+    "img_f8b217640749.png",
+    "img_2c83b95a22a5.png",
+    "img_f2ec182b1ad2.png",
+    "img_5589dc1de865.png",
+    "img_d7dda89125ef.png",
+    "img_a2c4cd1a71cb.png",
+    "img_aa70d2aaa5c6.png",
+    "img_1e5f818791b8.jpg"
+  ],
+  "cover_image": "img_a2c4cd1a71cb.png",
+  "cover_images": [
+    "img_a2c4cd1a71cb.png",
+    "img_aa70d2aaa5c6.png",
+    "img_1e5f818791b8.jpg"
+  ],
+  "source_urls": [
+    "http://m.toutiao.com/group/7714886732562416191/",
+    "https://timeline.sohu.com/news/yThXmGrJfH",
+    "http://m.163.com/dy/article/LCOT2P5G0552RGJF.html",
+    "https://www.tvmao.com/kanju/ZGFuJVti/episode",
+    "http://m.toutiao.com/group/7712461713102094848/",
+    "http://m.toutiao.com/group/7713372590219330075/",
+    "https://timeline.sohu.com/news/S8G5i4As1R",
+    "https://m.sohu.com/a/1109458036_122435019/",
+    "https://v.qq.com/x/cover/mzc002009mpc3y6/m3357nbfn8q.html",
+    "https://m.baike.com/wiki/%E9%A3%8E%E7%94%9F%E6%B0%B4%E8%B5%B7/7710522909509812239",
+    "https://www.cbsnews.com/news/the-fisher-king/",
+    "https://c.m.163.com/news/a/LCT3425D05560ABS.html",
+    "https://read.douban.com/competition/2017/judge/80921033",
+    "https://m.sohu.com/a/1107460118_122057242/",
+    "http://m.toutiao.com/group/7713390419756810786/",
+    "https://book.douban.com/subject/34205754/",
+    "https://ubook.reader.qq.com/baike/3dyr9wrwx0cxu",
+    "https://m.readnovel.com/baike/1y2jhj80yve84",
+    "https://m.xxsy.net/baike/axdj3tevmz3e",
+    "https://m.readnovel.com/baike/1y2jhj80yugqo",
+    "https://ubook.reader.qq.com/baike/3dyr9wrwx0cy4",
+    "https://timeline.sohu.com/news/ztVq11bax7",
+    "https://cj.sina.com.cn/articles/view/7879848925/1d5acf3dd06801wm0a?froms=ggmp",
+    "https://finance.sina.com.cn/jjxw/2026-02-05/doc-inhkuimf5779840.shtml",
+    "http://www.cctv.cn/teleplay/20051226/100726.shtml",
+    "https://sorhodeisland.com/stories/wakefields-own-emmy-nominated-costumer-of-the-gilded-age-denise-andres,105251",
+    "https://m.sohu.com/a/1106992070_122057242/",
+    "https://m.sohu.com/a/1105508314_122057242/",
+    "https://www.sina.cn/a/article/nizszek0677836.html",
+    "https://www.oneheatminute.com/articles/unseen-hollywood/2021/09/01/fletchwasntwon",
+    "https://observatoriodatv.com.br/colunistas/andre-santana/autor-da-nova-versao-de-pantanal-bruno-luperi-promete-boas-novidades",
+    "http://epaper.01ny.cn/http_rb/page/1/2018-12/10/B4/20181210B4_pdf.pdf",
+    "https://epaper.voc.com.cn/wcb/page/43/2010-11/29/03/2010112903_pdf.pdf",
+    "http://image.chinawriter.com.cn/61/2016/0120/U3875P843T61D1551F786DT20160120064809.pdf",
+    "http://paper.people.com.cn/rmrbhwb/page/2016-02/19/09/rmrbhwb2016021909.pdf",
+    "https://epaper.qlwb.com.cn/qlwb/PDF/20180208/A13.pdf",
+    "http://epaper.01ny.cn/http_cb/page/161/2019-11/26/C15/20191126C15_pdf.pdf",
+    "http://m.toutiao.com/group/7713201282181382710/",
+    "https://boxofficeindia.com/overseas-first-week?actorid=197",
+    "https://boxofficeindia.com/overseas-total-gross?actorid=197",
+    "https://boxofficeindia.com/india-first-week?actorid=197"
+  ],
+  "write_style": "根据素材写出来幽默风趣",
+  "ai_mode": "ai_model",
+  "has_ad": false,
+  "platform_assets": [
+    "toutiao",
+    "weitoutiao"
+  ],
+  "image_provenance": [
+    {
+      "page": "cover_wx",
+      "file": "/root/.openclaw/workspace/output/20261204_003016_244_e9qomqve/wx4b7dbfee857bdd31/magazine_img/cover_wx.png",
+      "source": "/root/.openclaw/workspace/output/20261204_003016_244_e9qomqve/downloads/describe_images/net_0.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "cover_toutiao",
+      "file": "/root/.openclaw/workspace/output/20261204_003016_244_e9qomqve/wx4b7dbfee857bdd31/magazine_img/cover_toutiao.png",
+      "source": "/root/.openclaw/workspace/output/20261204_003016_244_e9qomqve/downloads/describe_images/net_0.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_0",
+      "file": "/root/.openclaw/workspace/output/20261204_003016_244_e9qomqve/wx4b7dbfee857bdd31/magazine_img/slot_0.png",
+      "source": "/root/.openclaw/workspace/output/20261204_003016_244_e9qomqve/downloads/describe_images/net_3.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_1",
+      "file": "/root/.openclaw/workspace/output/20261204_003016_244_e9qomqve/wx4b7dbfee857bdd31/magazine_img/slot_1.png",
+      "source": "/root/.openclaw/workspace/output/20261204_003016_244_e9qomqve/downloads/describe_images/net_2.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_2",
+      "file": "/root/.openclaw/workspace/output/20261204_003016_244_e9qomqve/wx4b7dbfee857bdd31/magazine_img/slot_2.png",
+      "source": "/root/.openclaw/workspace/output/20261204_003016_244_e9qomqve/downloads/describe_images/net_8.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_3",
+      "file": "/root/.openclaw/workspace/output/20261204_003016_244_e9qomqve/wx4b7dbfee857bdd31/magazine_img/slot_3.png",
+      "source": "/root/.openclaw/workspace/output/20261204_003016_244_e9qomqve/downloads/describe_images/net_9.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_4",
+      "file": "/root/.openclaw/workspace/output/20261204_003016_244_e9qomqve/wx4b7dbfee857bdd31/magazine_img/slot_4.png",
+      "source": "/root/.openclaw/workspace/output/20261204_003016_244_e9qomqve/downloads/describe_images/net_26.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_5",
+      "file": "/root/.openclaw/workspace/output/20261204_003016_244_e9qomqve/wx4b7dbfee857bdd31/magazine_img/slot_5.png",
+      "source": "/root/.openclaw/workspace/output/20261204_003016_244_e9qomqve/downloads/describe_images/net_1.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    }
+  ],
+  "wechat_draft": {
+    "news": {
+      "media_id": "mfTq-eT-Vi2A9-HSfowcPELHsJurb705-xpKuxiBB5LV4gNlW0qE3MhO14qgxFeh",
+      "published": false
+    }
+  }
+}
