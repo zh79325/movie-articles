@@ -1,0 +1,123 @@
+{
+  "wechat_app_id": "wx4b7dbfee857bdd31",
+  "account_name": "沙雕表情集合",
+  "title": "废土黑作坊第三季9.1分，豆瓣小组却吵翻了",
+  "digest": "《废土黑作坊》第三季，豆瓣小组骂声一片，红果却挂着9.1分，这瓜我先蹲着不站队。",
+  "topic": "《废土黑作坊：从造一级弹开始第三季》",
+  "sentiment": "positive",
+  "session_id": "20261208_063016_550_04exzvkf",
+  "created_at": "2026-12-08 07:04:10",
+  "article_form": "news",
+  "word_count": 1172,
+  "image_count": 8,
+  "images": [
+    "img_9d46fcc64a96.png",
+    "img_ac6518362b25.png",
+    "img_45cf983aec9d.png",
+    "img_041585d59eb8.png",
+    "img_d17bfe92ebe6.png",
+    "img_16e5c8440719.png",
+    "img_11d325359390.png",
+    "img_75ebc0091e14.jpg"
+  ],
+  "cover_image": "img_16e5c8440719.png",
+  "cover_images": [
+    "img_16e5c8440719.png",
+    "img_11d325359390.png",
+    "img_75ebc0091e14.jpg"
+  ],
+  "source_urls": [
+    "https://m.sohu.com/a/1111326037_123063153/",
+    "https://m.sohu.com/a/1109753800_123063153/",
+    "https://m.sohu.com/a/1109725969_123063153/",
+    "https://m.sohu.com/a/1109768718_123063153/",
+    "https://www.artstation.com/artwork/YB5yDK",
+    "https://www.bilibili.com/video/av55691765/",
+    "https://m.sohu.com/a/1111419234_123063153/",
+    "https://www.artstation.com/artwork/K3Y0mr",
+    "https://www.artstation.com/artwork/OGn2wg",
+    "https://www.douban.com/group/topic/490734276/?_spm_id=MTg1MzgxNDY4",
+    "https://www.douban.com/group/topic/484269557/?_spm_id=NTAwNzAzODc",
+    "https://www.douban.com/group/topic/498408636/?_spm_id=MjIwNzU3NzM2",
+    "https://wap.jjwxc.net/review/3873270/",
+    "https://www.douban.com/group/topic/494971103/?_spm_id=MTMxNTYwMzI1"
+  ],
+  "write_style": "根据素材写出来幽默风趣",
+  "ai_mode": "ai_model",
+  "has_ad": false,
+  "platform_assets": [
+    "toutiao",
+    "weitoutiao"
+  ],
+  "image_provenance": [
+    {
+      "page": "cover_wx",
+      "file": "/root/.openclaw/workspace/output/20261208_063016_550_04exzvkf/wx4b7dbfee857bdd31/magazine_img/cover_wx.png",
+      "source": "/root/.openclaw/workspace/output/20261208_063016_550_04exzvkf/downloads/describe_images/net_8.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "cover_toutiao",
+      "file": "/root/.openclaw/workspace/output/20261208_063016_550_04exzvkf/wx4b7dbfee857bdd31/magazine_img/cover_toutiao.png",
+      "source": "/root/.openclaw/workspace/output/20261208_063016_550_04exzvkf/downloads/describe_images/net_8.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_0",
+      "file": "/root/.openclaw/workspace/output/20261208_063016_550_04exzvkf/wx4b7dbfee857bdd31/magazine_img/slot_0.png",
+      "source": "/root/.openclaw/workspace/output/20261208_063016_550_04exzvkf/downloads/describe_images/net_0.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_1",
+      "file": "/root/.openclaw/workspace/output/20261208_063016_550_04exzvkf/wx4b7dbfee857bdd31/magazine_img/slot_1.png",
+      "source": "/root/.openclaw/workspace/output/20261208_063016_550_04exzvkf/downloads/describe_images/net_6.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_2",
+      "file": "/root/.openclaw/workspace/output/20261208_063016_550_04exzvkf/wx4b7dbfee857bdd31/magazine_img/slot_2.png",
+      "source": "/root/.openclaw/workspace/output/20261208_063016_550_04exzvkf/downloads/describe_images/net_2.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_3",
+      "file": "/root/.openclaw/workspace/output/20261208_063016_550_04exzvkf/wx4b7dbfee857bdd31/magazine_img/slot_3.png",
+      "source": "/root/.openclaw/workspace/output/20261208_063016_550_04exzvkf/downloads/describe_images/net_7.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_4",
+      "file": "/root/.openclaw/workspace/output/20261208_063016_550_04exzvkf/wx4b7dbfee857bdd31/magazine_img/slot_4.png",
+      "source": "/root/.openclaw/workspace/output/20261208_063016_550_04exzvkf/downloads/describe_images/net_5.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    }
+  ],
+  "wechat_draft": {
+    "news": {
+      "media_id": "mfTq-eT-Vi2A9-HSfowcPEaingGtoee5q_VV_3jDE38nMbq_zTKP2Z2vDjN_PmHb",
+      "published": false
+    }
+  }
+}
