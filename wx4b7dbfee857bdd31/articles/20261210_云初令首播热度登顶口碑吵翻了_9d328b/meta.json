@@ -1,0 +1,158 @@
+{
+  "wechat_app_id": "wx4b7dbfee857bdd31",
+  "account_name": "沙雕表情集合",
+  "title": "《云初令》首播热度登顶，口碑吵翻了",
+  "digest": "《云初令》夸的骂的吵成一团，热度反倒一路破7500，这架吵得越凶，看的人越多？",
+  "topic": "《云初令》",
+  "sentiment": "positive",
+  "session_id": "20261210_003017_835_bcicifba",
+  "created_at": "2026-12-10 01:22:54",
+  "article_form": "news",
+  "word_count": 1094,
+  "image_count": 9,
+  "images": [
+    "img_b987d05ba21e.png",
+    "img_a20b216f7093.png",
+    "img_70801d4c8627.png",
+    "img_c536cd50f190.png",
+    "img_551aaff1042d.png",
+    "img_674459743a26.png",
+    "img_65d5a7e498da.png",
+    "img_44a0b029b785.png",
+    "img_dd184c6dfd00.jpg"
+  ],
+  "cover_image": "img_65d5a7e498da.png",
+  "cover_images": [
+    "img_65d5a7e498da.png",
+    "img_44a0b029b785.png",
+    "img_dd184c6dfd00.jpg"
+  ],
+  "source_urls": [
+    "http://news.qq.com/rain/a/20261209A0C90Z00",
+    "http://m.toutiao.com/group/7717293611087299114/",
+    "https://www.sina.cn/a/article/niszrua9514813.html",
+    "https://voh.com.vn/phim-anh/lich-chieu-phim-van-so-lenh-cua-ngu-thu-han-va-truong-van-long-684928.html",
+    "https://www.newhanfu.com/151671.html",
+    "https://www.sina.cn/a/article/niszrtv4355499.html",
+    "http://m.toutiao.com/group/7716791597446332957/",
+    "https://m.sohu.com/a/1112257983_99913067/",
+    "https://www.sina.cn/news/detail/5283698054532903.html",
+    "https://www.maoyan.com/films/1532421",
+    "https://m.baike.com/wiki/%E4%BA%91%E5%88%9D/7611069828509892671",
+    "https://m.sohu.com/a/1058135015_122538694/",
+    "https://www.sina.cn/news/detail/5283691774609573.html",
+    "https://m.baike.com/wiki/%E4%BA%91%E5%88%9D%E4%BB%A4/7555801963867226147",
+    "http://m.toutiao.com/group/7717262009154290211/",
+    "https://3g.china.com/act/ent/11005281/20261209/50020959.html",
+    "https://cj.sina.cn/articles/view/7879995944/1d5af3228068038qxw",
+    "http://m.toutiao.com/group/7717309770054631997/",
+    "https://www.douban.com/group/topic/345036911/?_spm_id=Mjc3MTIyMzM1&_i=6181831UXHfUJb",
+    "https://cj.sina.cn/articles/view/7880068323/1d5b04ce306802093n",
+    "http://m.toutiao.com/group/7717262439012434472/",
+    "https://m.baike.com/wiki/%E6%A5%9A%E7%BF%8A/7594363484700885027",
+    "https://sina.cn/news/detail/5248839121897848.html",
+    "http://m.toutiao.com/group/7716856324302127616/",
+    "http://m.toutiao.com/group/7715386241500234259/",
+    "https://www.sohu.com/a/1109215996_122057242",
+    "https://life.china.com/2026-04/04/content_561039.html",
+    "https://m.douban.com/people/266764154/",
+    "https://3g.china.com/act/ent/11005281/20260111/49152733.html",
+    "https://cj.sina.cn/articles/view/7879995944/1d5af3228068038nq9",
+    "https://3g.china.com/act/ent/11005281/20260111/49152723.html",
+    "http://news.qq.com/rain/a/20261209A08OXC00",
+    "https://www.sohu.com/a/991147150_122341234",
+    "http://ent.china.com/movie/newszh/11005281/20261209/50020959.html",
+    "https://www.douban.com/group/topic/507413866/?_spm_id=MTgwNzY4Nzkx",
+    "http://m.toutiao.com/group/7717317826545762835/",
+    "https://m.weibo.cn/detail/5374372597991257",
+    "https://m.weibo.cn/detail/5374372741122967",
+    "https://m.weibo.cn/detail/5374372611098579"
+  ],
+  "write_style": "根据素材写出来幽默风趣",
+  "ai_mode": "ai_model",
+  "has_ad": false,
+  "platform_assets": [
+    "toutiao",
+    "weitoutiao"
+  ],
+  "image_provenance": [
+    {
+      "page": "cover_wx",
+      "file": "/root/.openclaw/workspace/output/20261210_003017_835_bcicifba/wx4b7dbfee857bdd31/magazine_img/cover_wx.png",
+      "source": "/root/.openclaw/workspace/output/20261210_003017_835_bcicifba/downloads/describe_images/net_9.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "cover_toutiao",
+      "file": "/root/.openclaw/workspace/output/20261210_003017_835_bcicifba/wx4b7dbfee857bdd31/magazine_img/cover_toutiao.png",
+      "source": "/root/.openclaw/workspace/output/20261210_003017_835_bcicifba/downloads/describe_images/net_9.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_0",
+      "file": "/root/.openclaw/workspace/output/20261210_003017_835_bcicifba/wx4b7dbfee857bdd31/magazine_img/slot_0.png",
+      "source": "/root/.openclaw/workspace/output/20261210_003017_835_bcicifba/downloads/describe_images/net_0.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_1",
+      "file": "/root/.openclaw/workspace/output/20261210_003017_835_bcicifba/wx4b7dbfee857bdd31/magazine_img/slot_1.png",
+      "source": "/root/.openclaw/workspace/output/20261210_003017_835_bcicifba/downloads/describe_images/net_3.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_2",
+      "file": "/root/.openclaw/workspace/output/20261210_003017_835_bcicifba/wx4b7dbfee857bdd31/magazine_img/slot_2.png",
+      "source": "/root/.openclaw/workspace/output/20261210_003017_835_bcicifba/downloads/describe_images/net_27.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_3",
+      "file": "/root/.openclaw/workspace/output/20261210_003017_835_bcicifba/wx4b7dbfee857bdd31/magazine_img/slot_3.png",
+      "source": "/root/.openclaw/workspace/output/20261210_003017_835_bcicifba/downloads/describe_images/net_4.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_4",
+      "file": "/root/.openclaw/workspace/output/20261210_003017_835_bcicifba/wx4b7dbfee857bdd31/magazine_img/slot_4.png",
+      "source": "/root/.openclaw/workspace/output/20261210_003017_835_bcicifba/downloads/describe_images/net_5.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_5",
+      "file": "/root/.openclaw/workspace/output/20261210_003017_835_bcicifba/wx4b7dbfee857bdd31/magazine_img/slot_5.png",
+      "source": "/root/.openclaw/workspace/output/20261210_003017_835_bcicifba/downloads/describe_images/net_7.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    }
+  ],
+  "wechat_draft": {
+    "news": {
+      "media_id": "mfTq-eT-Vi2A9-HSfowcPERHgELCS9188GCBdKls-n2qZqTQvPVw_PZf-54dK_AX",
+      "published": false
+    }
+  }
+}
