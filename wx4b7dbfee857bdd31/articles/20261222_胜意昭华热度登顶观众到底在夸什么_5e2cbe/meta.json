@@ -1,0 +1,154 @@
+{
+  "wechat_app_id": "wx4b7dbfee857bdd31",
+  "account_name": "沙雕表情集合",
+  "title": "《胜意昭华》热度登顶，观众到底在夸什么",
+  "digest": "《胜意昭华》播放指数登顶，评论区却吵翻了：好看是真好看，套路也是真套路？",
+  "topic": "《胜意昭华》",
+  "sentiment": "positive",
+  "session_id": "20261222_063017_122_c10pxfny",
+  "created_at": "2026-12-22 07:17:48",
+  "article_form": "news",
+  "word_count": 1149,
+  "image_count": 9,
+  "images": [
+    "img_bae8b2b54e82.png",
+    "img_e9e370004159.png",
+    "img_b5748bdbe003.png",
+    "img_ad83d7102a1e.png",
+    "img_0fffb83a4d8f.png",
+    "img_9b431cc0de9f.png",
+    "img_82369e8c0519.png",
+    "img_b13e97cc7d6e.png",
+    "img_913998a1552e.jpg"
+  ],
+  "cover_image": "img_82369e8c0519.png",
+  "cover_images": [
+    "img_82369e8c0519.png",
+    "img_b13e97cc7d6e.png",
+    "img_913998a1552e.jpg"
+  ],
+  "source_urls": [
+    "http://m.toutiao.com/group/7717483242332422656/",
+    "http://news.qq.com/rain/a/20261210A06IBV00",
+    "https://travel.voc.com.cn/news/202612/34512778.html",
+    "https://www.tvmao.com/kanju/aXMhYWJi/episode/5-17",
+    "https://www.sohu.com/a/1113515083_122057242",
+    "https://www.tvmao.com/kanju/aXMhYWJi/episode/2-9",
+    "http://m.toutiao.com/group/7717609593102221824/",
+    "https://m.sohu.com/a/1113054352_121414896/",
+    "https://doramachina.org/novosti/5144-premera-doramy-cvetuschee-sijanie-ispolnennyh-zhelanij-vtoroj-shans-dlja-samoj-tragichnoj-geroini-proslavlennoj-zhenschiny.html",
+    "https://m.tvsou.com/article/20eb9a595916640b095d/",
+    "https://i.maoyan.com/asgard/celebrity/2801281?_v_=yes",
+    "https://gfrm.net/chronicle/iUp2XdfX.html",
+    "https://i.maoyan.com/asgard/movie/1675699?_v_=yes",
+    "https://k.sina.cn/article_2492353974_948e4db600101zm71.html",
+    "https://www.mgtv.com/h/882034/24445162.html",
+    "https://www.tvmao.com/kanju/aXMhYWJi/episode/6-22",
+    "https://c.m.163.com/news/a/LDQHCG2O05399FQZ.html",
+    "https://download.m.sohu.com/a/1115238994_100137999",
+    "https://www.tvmao.com/kanju/aXMhYWJi/episode/5-18",
+    "http://m.toutiao.com/group/7720162383121695251/",
+    "http://m.163.com/dy/article/LDQHCG2O05399FQZ.html",
+    "https://www.tvmao.com/kanju/aXMhYWJi/episode/4-15",
+    "http://m.toutiao.com/group/7717641858452554274/",
+    "https://www.tvmao.com/kanju/aXMhYWJi/episode/3-10",
+    "https://www.sina.cn/media/1361882355",
+    "https://m.sohu.com/a/1113515083_122057242/",
+    "https://www.sina.cn/news/detail/5311619146192985.html",
+    "https://www.sina.cn/news/detail/5311460806232881.html",
+    "https://hkcinema.cn/film/57317",
+    "http://www.hcjgxx.cn/wdoc_31739140.html",
+    "https://www.sina.cn/news/detail/5374267355302405.html",
+    "http://m.toutiao.com/group/7717893174110339599/",
+    "https://weibo.com/2/detail/5377763688055316",
+    "http://m.toutiao.com/group/7719436980949385743/",
+    "https://weibo.com/2/detail/5375980973854590"
+  ],
+  "write_style": "根据素材写出来幽默风趣",
+  "ai_mode": "ai_model",
+  "has_ad": false,
+  "platform_assets": [
+    "toutiao",
+    "weitoutiao"
+  ],
+  "image_provenance": [
+    {
+      "page": "cover_wx",
+      "file": "/root/.openclaw/workspace/output/20261222_063017_122_c10pxfny/wx4b7dbfee857bdd31/magazine_img/cover_wx.png",
+      "source": "/root/.openclaw/workspace/output/20261222_063017_122_c10pxfny/downloads/describe_images/net_0.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "cover_toutiao",
+      "file": "/root/.openclaw/workspace/output/20261222_063017_122_c10pxfny/wx4b7dbfee857bdd31/magazine_img/cover_toutiao.png",
+      "source": "/root/.openclaw/workspace/output/20261222_063017_122_c10pxfny/downloads/describe_images/net_0.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_0",
+      "file": "/root/.openclaw/workspace/output/20261222_063017_122_c10pxfny/wx4b7dbfee857bdd31/magazine_img/slot_0.png",
+      "source": "/root/.openclaw/workspace/output/20261222_063017_122_c10pxfny/downloads/describe_images/net_24.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_1",
+      "file": "/root/.openclaw/workspace/output/20261222_063017_122_c10pxfny/wx4b7dbfee857bdd31/magazine_img/slot_1.png",
+      "source": "/root/.openclaw/workspace/output/20261222_063017_122_c10pxfny/downloads/describe_images/net_19.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_2",
+      "file": "/root/.openclaw/workspace/output/20261222_063017_122_c10pxfny/wx4b7dbfee857bdd31/magazine_img/slot_2.png",
+      "source": "/root/.openclaw/workspace/output/20261222_063017_122_c10pxfny/downloads/describe_images/net_20.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_3",
+      "file": "/root/.openclaw/workspace/output/20261222_063017_122_c10pxfny/wx4b7dbfee857bdd31/magazine_img/slot_3.png",
+      "source": "/root/.openclaw/workspace/output/20261222_063017_122_c10pxfny/downloads/describe_images/net_30.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_4",
+      "file": "/root/.openclaw/workspace/output/20261222_063017_122_c10pxfny/wx4b7dbfee857bdd31/magazine_img/slot_4.png",
+      "source": "/root/.openclaw/workspace/output/20261222_063017_122_c10pxfny/downloads/describe_images/net_7.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_5",
+      "file": "/root/.openclaw/workspace/output/20261222_063017_122_c10pxfny/wx4b7dbfee857bdd31/magazine_img/slot_5.png",
+      "source": "/root/.openclaw/workspace/output/20261222_063017_122_c10pxfny/downloads/describe_images/net_4.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    }
+  ],
+  "wechat_draft": {
+    "news": {
+      "media_id": "mfTq-eT-Vi2A9-HSfowcPNaARr4NkrqRZLmoSH4K6t6MVpWDeOD34-4_PWmUEhX4",
+      "published": false
+    }
+  }
+}
