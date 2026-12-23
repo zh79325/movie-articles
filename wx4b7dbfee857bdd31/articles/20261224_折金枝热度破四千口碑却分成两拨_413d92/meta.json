@@ -1,0 +1,149 @@
+{
+  "wechat_app_id": "wx4b7dbfee857bdd31",
+  "account_name": "沙雕表情集合",
+  "title": "《折金枝》热度破四千，口碑却分成两拨",
+  "digest": "同一部《折金枝》，一边夸女主一边算完播率，两边吵得谁也不服谁，这瓜怎么吃？",
+  "topic": "《折金枝》",
+  "sentiment": "neutral",
+  "session_id": "20261224_063018_050_x4dgcfij",
+  "created_at": "2026-12-24 07:20:29",
+  "article_form": "news",
+  "word_count": 1231,
+  "image_count": 8,
+  "images": [
+    "img_dc4d73b042d3.png",
+    "img_73d76dffbcbb.png",
+    "img_c64dbdf51122.jpg",
+    "img_7bdd8779dbf5.png",
+    "img_d0e598c843cb.png",
+    "img_18b3d1b03eb3.png",
+    "img_a1d1b4d7422e.png",
+    "img_6ce45683382b.jpg"
+  ],
+  "cover_image": "img_18b3d1b03eb3.png",
+  "cover_images": [
+    "img_18b3d1b03eb3.png",
+    "img_a1d1b4d7422e.png",
+    "img_6ce45683382b.jpg"
+  ],
+  "source_urls": [
+    "http://m.toutiao.com/group/7665892942212776471/",
+    "https://biznews.sohu.com/a/1054919654_121203684",
+    "https://www.douban.com/group/topic/336933191/?_spm_id=MTQxNDQ0NTg0",
+    "https://www.jjwxc.net/onebook.php?chapterid=0&novelid=6124565",
+    "https://m.qimao.com/shuku/1780893/?full_screen=3&hasNavBar=false",
+    "https://www.jjwxc.net/onebook.php?novelid=5678068",
+    "https://www.douban.com/group/topic/336691881/?_spm_id=MTM5NzkyNzIz",
+    "https://maoyan.dianping.com/asgard/movie/1600010",
+    "http://www.iqiyi.com/v_1dzwbd0pil8.html",
+    "http://www.iqiyi.com/v_nuub5xetn4.html",
+    "https://www.sina.cn/news/detail/5323066475544902.html",
+    "https://m.sohu.com/a/1056441949_532230/",
+    "https://www.jjwxc.net/comment.php?novelid=7066568",
+    "https://www.douban.com/group/topic/504553119/?_spm_id=MTkxMDI0MDMy",
+    "http://m.toutiao.com/group/7550978070472950287/",
+    "https://wyb.chinawriter.com.cn/attachment/202303/01/4436e9a3-3842-4431-a7f7-063ad08761db.pdf",
+    "https://www.jjwxc.net/onebook.php?chapterid=0&novelid=4644089",
+    "https://fanqienovel.com/comment/7371518594481392649-7386527742547182360?force_mobile=1",
+    "https://m.tvsou.com/storys/69cb69488f/",
+    "https://www.douban.com/group/topic/487528291/?_spm_id=NTI0Mjc0NzM&start=700",
+    "https://m.douban.com/movie/review/17163497/",
+    "https://finance.sina.com.cn/wm/2026-07-17/doc-iniiccuy4228489.shtml",
+    "https://ecency.com/@nostalgic1212/vicky-s-life-x-b0d040ece16c",
+    "https://www.sohu.com/a/1099684308_122057242",
+    "https://news.sohu.com/a/1106615695_122411245",
+    "https://m.sohu.com/a/1107057691_122057242/",
+    "https://finance.ynet.com/2026/12/19/4072730t632.html",
+    "http://tech.china.com/articles/20261219/202612192000694.html",
+    "https://finance.sina.com.cn/wm/2026-07-20/doc-iniinscu9615410.shtml",
+    "https://cle.ens-lyon.fr/anglais/arts/cinema/olive-kitterdige-2014-lisa-cholodenko",
+    "https://wyb.chinawriter.com.cn/attachment/202401/05/e83c4acf-bdc8-49f3-acc6-cd038c0050fd.pdf",
+    "https://www.goldderby.com/feature/women-talking-producer-dede-gardner-video-interview-1205169966/amp/",
+    "https://quillandquire.com/authors/2015/04/29/qa-author-john-vaillant-and-filmmaker-sasha-snow-on-adapting-each-others-work/",
+    "https://www.jjwxc.net/comment.php?novelid=4644089",
+    "https://www.douban.com/group/topic/478855908/?_spm_id=ODI0ODI0NTI",
+    "https://fanqienovel.com/comment/7311633909240826943-7671933040193979161?force_mobile=1",
+    "https://www.jjwxc.net/comment.php?belike=1&novelid=4644089",
+    "https://www.douban.com/group/topic/336663206/?_spm_id=Mjc2NDA1MDEx"
+  ],
+  "write_style": "根据素材写出来幽默风趣",
+  "ai_mode": "ai_model",
+  "has_ad": false,
+  "platform_assets": [
+    "toutiao",
+    "weitoutiao"
+  ],
+  "image_provenance": [
+    {
+      "page": "cover_wx",
+      "file": "/root/.openclaw/workspace/output/20261224_063018_050_x4dgcfij/wx4b7dbfee857bdd31/magazine_img/cover_wx.png",
+      "source": "/root/.openclaw/workspace/output/20261224_063018_050_x4dgcfij/downloads/describe_images/net_0.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "cover_toutiao",
+      "file": "/root/.openclaw/workspace/output/20261224_063018_050_x4dgcfij/wx4b7dbfee857bdd31/magazine_img/cover_toutiao.png",
+      "source": "/root/.openclaw/workspace/output/20261224_063018_050_x4dgcfij/downloads/describe_images/net_0.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_0",
+      "file": "/root/.openclaw/workspace/output/20261224_063018_050_x4dgcfij/wx4b7dbfee857bdd31/magazine_img/slot_0.png",
+      "source": "/root/.openclaw/workspace/output/20261224_063018_050_x4dgcfij/downloads/describe_images/net_9.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_1",
+      "file": "/root/.openclaw/workspace/output/20261224_063018_050_x4dgcfij/wx4b7dbfee857bdd31/magazine_img/slot_1.png",
+      "source": "/root/.openclaw/workspace/output/20261224_063018_050_x4dgcfij/downloads/describe_images/net_2.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_2",
+      "file": "/root/.openclaw/workspace/output/20261224_063018_050_x4dgcfij/downloads/describe_images/net_30.jpg",
+      "source": "/root/.openclaw/workspace/output/20261224_063018_050_x4dgcfij/downloads/describe_images/net_30.jpg",
+      "status": "raw",
+      "attempts": 3,
+      "issues": [
+        "内容溢出根容器（被裁切或出现滚动）"
+      ],
+      "reused": false
+    },
+    {
+      "page": "slot_3",
+      "file": "/root/.openclaw/workspace/output/20261224_063018_050_x4dgcfij/wx4b7dbfee857bdd31/magazine_img/slot_3.png",
+      "source": "/root/.openclaw/workspace/output/20261224_063018_050_x4dgcfij/downloads/describe_images/net_11.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_4",
+      "file": "/root/.openclaw/workspace/output/20261224_063018_050_x4dgcfij/wx4b7dbfee857bdd31/magazine_img/slot_4.png",
+      "source": "/root/.openclaw/workspace/output/20261224_063018_050_x4dgcfij/downloads/describe_images/net_23.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    }
+  ],
+  "wechat_draft": {
+    "news": {
+      "media_id": "mfTq-eT-Vi2A9-HSfowcPO5yjqdiUF-PUMXfZDsk7fgysKRGjk6A-nnzYLw5eTeS",
+      "published": false
+    }
+  }
+}
