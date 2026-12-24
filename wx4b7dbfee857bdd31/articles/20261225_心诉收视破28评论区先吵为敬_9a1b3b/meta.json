@@ -1,0 +1,176 @@
+{
+  "wechat_app_id": "wx4b7dbfee857bdd31",
+  "account_name": "沙雕表情集合",
+  "title": "《心诉》收视破2.8，评论区先吵为敬",
+  "digest": "《心诉》收视破2.8登顶，评论区却先吵翻了，夸的和挑刺的到底在争什么？",
+  "topic": "《心诉》",
+  "sentiment": "positive",
+  "session_id": "20261225_003021_734_qujn5k74",
+  "created_at": "2026-12-25 01:32:01",
+  "article_form": "news",
+  "word_count": 1185,
+  "image_count": 10,
+  "images": [
+    "img_bdacc796a26e.png",
+    "img_6b5cda7b732a.png",
+    "img_829f8f55988f.png",
+    "img_8e678c13ead5.png",
+    "img_48febd523b75.png",
+    "img_987f756a5651.png",
+    "img_95fbe76e94fe.png",
+    "img_ab3b04c3566c.png",
+    "img_f4067dcc421a.png",
+    "img_560f14287422.jpg"
+  ],
+  "cover_image": "img_ab3b04c3566c.png",
+  "cover_images": [
+    "img_ab3b04c3566c.png",
+    "img_f4067dcc421a.png",
+    "img_560f14287422.jpg"
+  ],
+  "source_urls": [
+    "http://m.toutiao.com/group/7720826599491043874/",
+    "https://www.peopleapp.com/rmharticle/30053834503",
+    "http://m.toutiao.com/group/7722394135843357199/",
+    "http://m.toutiao.com/group/7720513418108650019/",
+    "http://m.toutiao.com/group/7722486277534253594/",
+    "https://m.baike.com/wiki/%E7%BD%97%E8%BF%85/7722393397885141046",
+    "http://m.toutiao.com/group/7722325115145077275/",
+    "http://m.toutiao.com/group/7721573970436260390/",
+    "http://ent.china.com.cn/2026-12/18/content_43512405.shtml",
+    "https://www.juguanxi.com/series/xinsu/actors.html",
+    "https://c.m.163.com/news/a/LELT8BE60552PE7H.html",
+    "http://m.toutiao.com/group/7720534421341848104/",
+    "http://www.jcrb.com/livenews/2026/202612/t20261223_1079173.html",
+    "https://m.sohu.com/a/1119125523_122057242/",
+    "https://www.tvmao.com/kanju/cCFhYmNg/episode/3-11",
+    "https://fazhi.yunnan.cn/system/2026/12/23/034229123.shtml",
+    "http://m.toutiao.com/group/7722666911745524239/",
+    "https://m.sohu.com/a/1119127559_122782491/",
+    "https://peking.bjd.com.cn/content/s6b2bba95e4b039a8e2f52c52.html",
+    "http://m.toutiao.com/group/7721705682893931036/",
+    "https://www.163.com/dy/article/LEU8QDE60517STOQ.html",
+    "https://m.thepaper.cn/newsDetail_forward_34768163",
+    "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkewqsu8553144.shtml.md",
+    "http://m.toutiao.com/group/7722852161893204515/",
+    "http://www.jcrb.com/livenews/2026/202612/t20261222_1078761.html",
+    "http://www.jcrb.com/livenews/2026/202612/t20261222_1078763.html",
+    "https://finance.sina.com.cn/jjxw/2026-12-23/doc-inkfcaxe7763032.shtml.md",
+    "https://www.spp.gov.cn/spp/zdgz/202612/t20261212_743094.shtml",
+    "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyiaa2678853.shtml.md",
+    "https://www.shenyang.jcy.gov.cn/html/jcy/xw/jcylj1/sykfq/jcwh111111111111111/2132362095257554946.html",
+    "https://www.jcrb.com/livenews/2026/202612/t20261212_1072980.html",
+    "https://www.tvinsider.com/84359/costuming-hallmark-channels-when-calls-the-heart/?srsltid=AfmBOoqVPWAxB4rWk-3daJhFwFE5xjPxDV5-j35fZCDa2eW8o3FAgk9F",
+    "https://finance.sina.com.cn/jjxw/2026-12-23/doc-inkfcaxe7763032.shtml",
+    "https://c.m.163.com/news/a/LEORVK6D0552D1FK.html",
+    "https://yule.360.com/detail/5343707",
+    "http://m.163.com/dy/article/LEU8QDE60517STOQ.html",
+    "http://m.toutiao.com/group/7720861762483929619/",
+    "http://m.toutiao.com/group/7718226897364140571/",
+    "https://www.sohu.com/a/1116945541_122541903",
+    "https://weibo.com/2/detail/5379061543341240",
+    "https://www.sohu.com/a/1116994524_122057242",
+    "https://weibo.com/2/detail/5378694354834653",
+    "https://k.sina.com.cn/article_5392517485_1416b496d02001tdvf.html",
+    "https://c.m.163.com/news/a/LEGMB4EF055277PH.html",
+    "http://download.m.sohu.com/a/1117058982_122541903",
+    "https://www.sina.cn/media/6858267513",
+    "https://weibo.com/2/detail/5379260888122979"
+  ],
+  "write_style": "根据素材写出来幽默风趣",
+  "ai_mode": "ai_model",
+  "has_ad": false,
+  "platform_assets": [
+    "toutiao",
+    "weitoutiao"
+  ],
+  "image_provenance": [
+    {
+      "page": "cover_wx",
+      "file": "/root/.openclaw/workspace/output/20261225_003021_734_qujn5k74/wx4b7dbfee857bdd31/magazine_img/cover_wx.png",
+      "source": "/root/.openclaw/workspace/output/20261225_003021_734_qujn5k74/downloads/describe_images/net_1.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "cover_toutiao",
+      "file": "/root/.openclaw/workspace/output/20261225_003021_734_qujn5k74/wx4b7dbfee857bdd31/magazine_img/cover_toutiao.png",
+      "source": "/root/.openclaw/workspace/output/20261225_003021_734_qujn5k74/downloads/describe_images/net_1.jpg",
+      "status": "magazine",
+      "attempts": 3,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_0",
+      "file": "/root/.openclaw/workspace/output/20261225_003021_734_qujn5k74/wx4b7dbfee857bdd31/magazine_img/slot_0.png",
+      "source": "/root/.openclaw/workspace/output/20261225_003021_734_qujn5k74/downloads/describe_images/net_2.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_1",
+      "file": "/root/.openclaw/workspace/output/20261225_003021_734_qujn5k74/wx4b7dbfee857bdd31/magazine_img/slot_1.png",
+      "source": "/root/.openclaw/workspace/output/20261225_003021_734_qujn5k74/downloads/describe_images/net_34.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_2",
+      "file": "/root/.openclaw/workspace/output/20261225_003021_734_qujn5k74/wx4b7dbfee857bdd31/magazine_img/slot_2.png",
+      "source": "/root/.openclaw/workspace/output/20261225_003021_734_qujn5k74/downloads/describe_images/net_26.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_3",
+      "file": "/root/.openclaw/workspace/output/20261225_003021_734_qujn5k74/wx4b7dbfee857bdd31/magazine_img/slot_3.png",
+      "source": "/root/.openclaw/workspace/output/20261225_003021_734_qujn5k74/downloads/describe_images/net_9.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_4",
+      "file": "/root/.openclaw/workspace/output/20261225_003021_734_qujn5k74/wx4b7dbfee857bdd31/magazine_img/slot_4.png",
+      "source": "/root/.openclaw/workspace/output/20261225_003021_734_qujn5k74/downloads/describe_images/net_8.jpg",
+      "status": "magazine",
+      "attempts": 3,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_5",
+      "file": "/root/.openclaw/workspace/output/20261225_003021_734_qujn5k74/wx4b7dbfee857bdd31/magazine_img/slot_5.png",
+      "source": "/root/.openclaw/workspace/output/20261225_003021_734_qujn5k74/downloads/describe_images/net_25.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_6",
+      "file": "/root/.openclaw/workspace/output/20261225_003021_734_qujn5k74/wx4b7dbfee857bdd31/magazine_img/slot_6.png",
+      "source": "/root/.openclaw/workspace/output/20261225_003021_734_qujn5k74/downloads/describe_images/net_13.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    }
+  ],
+  "wechat_draft": {
+    "news": {
+      "media_id": "mfTq-eT-Vi2A9-HSfowcPCc9GQ5J9yFUBtXkCOInyebdjZWo6t1fpZ6Kw3twNOFs",
+      "published": false
+    }
+  }
+}
