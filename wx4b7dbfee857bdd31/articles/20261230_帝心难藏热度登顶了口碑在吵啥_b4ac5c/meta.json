@@ -1,0 +1,162 @@
+{
+  "wechat_app_id": "wx4b7dbfee857bdd31",
+  "account_name": "沙雕表情集合",
+  "title": "帝心难藏热度登顶了，口碑在吵啥",
+  "digest": "《帝心难藏》开播热度冲上16784，评论区却吵起来了：热度高，就等于口碑好吗？",
+  "topic": "《帝心难藏》",
+  "sentiment": "positive",
+  "session_id": "20261230_063021_531_mmkcuj95",
+  "created_at": "2026-12-30 07:21:15",
+  "article_form": "news",
+  "word_count": 1318,
+  "image_count": 9,
+  "images": [
+    "img_e91083bad49e.png",
+    "img_5da85508bba3.png",
+    "img_fc160ad8adc9.png",
+    "img_f3789b439309.png",
+    "img_3450cf1db2db.png",
+    "img_48092d52f58f.jpg",
+    "img_6754d89981c4.png",
+    "img_248c63f28893.png",
+    "img_8e8ae949ed9a.jpg"
+  ],
+  "cover_image": "img_6754d89981c4.png",
+  "cover_images": [
+    "img_6754d89981c4.png",
+    "img_248c63f28893.png",
+    "img_8e8ae949ed9a.jpg"
+  ],
+  "source_urls": [
+    "https://www.sohu.com/a/1119771818_122569305",
+    "https://voh.com.vn/phim-anh/phuong-dat-luan-va-ha-lam-dau-long-vua-kho-giau-688057.html",
+    "https://irecommend.ru/content/imperatorskoe-serdtse-ne-spryatat-2026-s-fan-i-lunem-i-khe-lan-dou-smeshnaya-dorama-pro-popa",
+    "https://www.tvmao.com/kanju/IWFiY2Vs/episode/3-11",
+    "http://m.toutiao.com/group/7723469498266812963/",
+    "https://www.newhanfu.com/151637.html",
+    "http://download.m.sohu.com/a/1119723476_123035703",
+    "https://www.tvmao.com/kanju/IWFiY2Vs/episode/1-4",
+    "https://www.cpophome.com/di-xin-nan-cang-alen-fang-he-landou/",
+    "http://m.v.qq.com/x/m/play?cid=mzc002005bpsidq&mobile=1",
+    "https://www.sina.cn/news/detail/5323832400289240.html",
+    "https://v.qq.com/x/cover/mzc002005bpsidq/o3299f5ah5w.html",
+    "https://m.weibo.cn/detail/5381599505945871",
+    "https://weibo.com/2/detail/5378922894067151",
+    "https://www.sina.cn/news/detail/5378960271868158.html",
+    "https://m.sohu.com/a/1119301709_122057242/",
+    "https://weibo.com/2/detail/5378960271868158",
+    "http://news.sohu.com/a/1119723476_123035703",
+    "https://www.sohu.com/a/1119301709_122057242",
+    "https://www.tvmao.com/kanju/IWFiY2Vs/episode",
+    "https://www.cpophome.com/es/di-xin-nan-cang-alen-fang-he-landou/",
+    "https://www.tvmao.com/kanju/IWFiY2Vs/episode/3-10",
+    "https://www.tvmao.com/kanju/IWFiY2Vs/episode/2-8",
+    "https://v.qq.com/x/cover/mzc002005bpsidq/b32996mpgea.html",
+    "https://m.baike.com/wiki/%E5%B8%9D%E5%BF%83%E9%9A%BE%E8%97%8F/7722336065252524072",
+    "https://m.sohu.com/a/1120844765_121172198/",
+    "https://www.hengdiantour.com/book/showword.asp?id=17736",
+    "https://dyapp.dynews.zj.cn/webDetails/news?id=20451855&tenantId=49",
+    "https://wiki.d-addicts.com/z0f76a1d14fd21a8fb5fd0d03e0fdc3d3cedae52f?cttl=3600&id=7fa3b767c460b54a2be4d49030b349c7&wsidchk=7194778",
+    "http://m.toutiao.com/group/7721369583675769379/",
+    "https://www.cpophome.com/ro/di-xin-nan-cang-alen-fang-he-landou/",
+    "https://m.weibo.cn/detail/5381051803503765",
+    "https://m.weibo.cn/detail/5381045323306978",
+    "https://m.v.qq.com/x/m/play?cid=mzc002005bpsidq&vid=p3299ce3o5x",
+    "http://m.toutiao.com/group/7723033653639283219/",
+    "https://www.douban.com/doulist/162491695/",
+    "https://m.jjwxc.net/novelreview/index?novelid=7762715",
+    "https://3g.jjwxc.net/review/4129644/26/",
+    "https://www.douban.com/group/topic/503665289/?_spm_id=MzE1NDU2MQ",
+    "https://n.cmread.com/nap/p/t_pllb.jsp?bid=1148385768&newWebview=1",
+    "https://www.douban.com/group/topic/501835855/?_spm_id=MTU1NTU3OTQ2"
+  ],
+  "write_style": "根据素材写出来幽默风趣",
+  "ai_mode": "ai_model",
+  "has_ad": false,
+  "platform_assets": [
+    "toutiao",
+    "weitoutiao"
+  ],
+  "image_provenance": [
+    {
+      "page": "cover_wx",
+      "file": "/root/.openclaw/workspace/output/20261230_063021_531_mmkcuj95/wx4b7dbfee857bdd31/magazine_img/cover_wx.png",
+      "source": "/root/.openclaw/workspace/output/20261230_063021_531_mmkcuj95/downloads/describe_images/net_1.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "cover_toutiao",
+      "file": "/root/.openclaw/workspace/output/20261230_063021_531_mmkcuj95/wx4b7dbfee857bdd31/magazine_img/cover_toutiao.png",
+      "source": "/root/.openclaw/workspace/output/20261230_063021_531_mmkcuj95/downloads/describe_images/net_1.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_0",
+      "file": "/root/.openclaw/workspace/output/20261230_063021_531_mmkcuj95/wx4b7dbfee857bdd31/magazine_img/slot_0.png",
+      "source": "/root/.openclaw/workspace/output/20261230_063021_531_mmkcuj95/downloads/describe_images/net_0.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_1",
+      "file": "/root/.openclaw/workspace/output/20261230_063021_531_mmkcuj95/wx4b7dbfee857bdd31/magazine_img/slot_1.png",
+      "source": "/root/.openclaw/workspace/output/20261230_063021_531_mmkcuj95/downloads/describe_images/net_2.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_2",
+      "file": "/root/.openclaw/workspace/output/20261230_063021_531_mmkcuj95/wx4b7dbfee857bdd31/magazine_img/slot_2.png",
+      "source": "/root/.openclaw/workspace/output/20261230_063021_531_mmkcuj95/downloads/describe_images/net_3.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_3",
+      "file": "/root/.openclaw/workspace/output/20261230_063021_531_mmkcuj95/wx4b7dbfee857bdd31/magazine_img/slot_3.png",
+      "source": "/root/.openclaw/workspace/output/20261230_063021_531_mmkcuj95/downloads/describe_images/net_5.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_4",
+      "file": "/root/.openclaw/workspace/output/20261230_063021_531_mmkcuj95/wx4b7dbfee857bdd31/magazine_img/slot_4.png",
+      "source": "/root/.openclaw/workspace/output/20261230_063021_531_mmkcuj95/downloads/describe_images/net_9.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_5",
+      "file": "/root/.openclaw/workspace/output/20261230_063021_531_mmkcuj95/downloads/describe_images/net_11.jpg",
+      "source": "/root/.openclaw/workspace/output/20261230_063021_531_mmkcuj95/downloads/describe_images/net_11.jpg",
+      "status": "raw",
+      "attempts": 3,
+      "issues": [
+        "内容溢出根容器（被裁切或出现滚动）"
+      ],
+      "reused": false
+    }
+  ],
+  "wechat_draft": {
+    "news": {
+      "media_id": "mfTq-eT-Vi2A9-HSfowcPJ5L4tPigfPo79YOElLIBfhXs1YGLEDkEwbfUhwyDZIh",
+      "published": false
+    }
+  }
+}
