@@ -1,0 +1,149 @@
+{
+  "wechat_app_id": "wx4b7dbfee857bdd31",
+  "account_name": "沙雕表情集合",
+  "title": "废土黑作坊第四季，从第12名爬到第1",
+  "digest": "《废土黑作坊》第四季上线1天登顶，9.1分配9819万热度，短剧圈这牌桌是真被掀了？",
+  "topic": "《废土黑作坊：从造一级弹开始第四季》",
+  "sentiment": "positive",
+  "session_id": "20261231_003021_236_0ujvm451",
+  "created_at": "2026-12-31 01:20:24",
+  "article_form": "news",
+  "word_count": 1094,
+  "image_count": 8,
+  "images": [
+    "img_71c6dad4ae15.png",
+    "img_db19dff483db.png",
+    "img_8bfe29181818.png",
+    "img_62c9ea12a2b0.png",
+    "img_51614ac52a90.png",
+    "img_5b64f6da1e6e.png",
+    "img_b0d8ed64415d.png",
+    "img_92dca90d0cf4.jpg"
+  ],
+  "cover_image": "img_5b64f6da1e6e.png",
+  "cover_images": [
+    "img_5b64f6da1e6e.png",
+    "img_b0d8ed64415d.png",
+    "img_92dca90d0cf4.jpg"
+  ],
+  "source_urls": [
+    "https://52juben.com/show/learn/j/study-1fd656bc647d871f5dc4",
+    "https://hongguoduanju.com/s/MjNiUaLYmSY/",
+    "https://m.sohu.com/a/1120853187_123063153/",
+    "http://m.toutiao.com/group/7723919904436503082/",
+    "https://wangwendashuju.com/anime/detail?media=hongguo&seriesId=7711747072818416665",
+    "https://www.sohu.com/a/1111326037_123063153",
+    "https://m.sohu.com/a/1114571080_123063153/",
+    "https://hongguoduanju.com/s/Nuc5xQOX6YQ/",
+    "https://www.sohu.com/a/1109769006_123063153",
+    "https://www.sohu.com/a/1110182242_123063153",
+    "https://novelcatch.com/drama/market/originals/7681239069396831294",
+    "https://hongguoduanju.com/s/q3AVjgr0gsU/",
+    "https://www.163.com/dy/article/LDANQTBH05118O92.html",
+    "https://m.36kr.com/p/4096443626390536",
+    "https://m.weibo.cn/detail/5376315147944024",
+    "https://m.weibo.cn/detail/5381434218906851",
+    "https://hongguoduanju.com/s/_2y6PK-yuKo/",
+    "https://www.sohu.com/a/1114571080_123063153",
+    "https://fanqienovel.com/comment/7681239069396831294-7701614299044791064?force_mobile=1",
+    "https://m.weibo.cn/detail/5373072711615485",
+    "https://hongguoduanju.com/community/post/7721298845044310553",
+    "https://bbs.nga.cn/read.php?tid=48040422",
+    "https://hongguoduanju.com/s/ia0NBKWWVVY/",
+    "https://www.163.com/dy/article/LD6B0JEG0537NB0I.html",
+    "https://hongguoduanju.com/s/W7nfDCi2Bd0/",
+    "https://www.sohu.com/a/1111419234_123063153",
+    "https://hongguoduanju.com/s/sjAIUDnGdnA/",
+    "https://www.sohu.com/a/1109753800_123063153",
+    "https://www.dafanghuyu.com/news/743.html",
+    "https://m.douban.com/note/875762759/",
+    "https://www.mimicvfx.com/post/how-visual-effects-are-made",
+    "https://m.weibo.cn/detail/5380684081529093",
+    "https://duanju.xiaoyun.com/board?list=hot-drama&sort=reviewCount&type=comic",
+    "https://duanjuradar.com/boards",
+    "https://www.duanjugongcheng.com/cn/bangdan/ju/fei-tu-hei-zuo-fang-cong-zao-yi-ji-tan-kai-shi",
+    "https://novelcatch.com/drama/market/originals",
+    "https://www.dianyingjie.com.cn/2026/1130/414172.shtml",
+    "https://m.weibo.cn/detail/5377499309542221",
+    "https://www.soduanju.com/bangdan/index.html",
+    "https://wangwendashuju.com/hongguo"
+  ],
+  "write_style": "根据素材写出来幽默风趣",
+  "ai_mode": "ai_model",
+  "has_ad": false,
+  "platform_assets": [
+    "toutiao",
+    "weitoutiao"
+  ],
+  "image_provenance": [
+    {
+      "page": "cover_wx",
+      "file": "/root/.openclaw/workspace/output/20261231_003021_236_0ujvm451/wx4b7dbfee857bdd31/magazine_img/cover_wx.png",
+      "source": "/root/.openclaw/workspace/output/20261231_003021_236_0ujvm451/downloads/describe_images/net_0.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "cover_toutiao",
+      "file": "/root/.openclaw/workspace/output/20261231_003021_236_0ujvm451/wx4b7dbfee857bdd31/magazine_img/cover_toutiao.png",
+      "source": "/root/.openclaw/workspace/output/20261231_003021_236_0ujvm451/downloads/describe_images/net_0.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_0",
+      "file": "/root/.openclaw/workspace/output/20261231_003021_236_0ujvm451/wx4b7dbfee857bdd31/magazine_img/slot_0.png",
+      "source": "/root/.openclaw/workspace/output/20261231_003021_236_0ujvm451/downloads/describe_images/net_7.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_1",
+      "file": "/root/.openclaw/workspace/output/20261231_003021_236_0ujvm451/wx4b7dbfee857bdd31/magazine_img/slot_1.png",
+      "source": "/root/.openclaw/workspace/output/20261231_003021_236_0ujvm451/downloads/describe_images/net_6.jpg",
+      "status": "magazine",
+      "attempts": 3,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_2",
+      "file": "/root/.openclaw/workspace/output/20261231_003021_236_0ujvm451/wx4b7dbfee857bdd31/magazine_img/slot_2.png",
+      "source": "/root/.openclaw/workspace/output/20261231_003021_236_0ujvm451/downloads/describe_images/net_4.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_3",
+      "file": "/root/.openclaw/workspace/output/20261231_003021_236_0ujvm451/wx4b7dbfee857bdd31/magazine_img/slot_3.png",
+      "source": "/root/.openclaw/workspace/output/20261231_003021_236_0ujvm451/downloads/describe_images/net_5.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_4",
+      "file": "/root/.openclaw/workspace/output/20261231_003021_236_0ujvm451/wx4b7dbfee857bdd31/magazine_img/slot_4.png",
+      "source": "/root/.openclaw/workspace/output/20261231_003021_236_0ujvm451/downloads/describe_images/net_9.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    }
+  ],
+  "wechat_draft": {
+    "news": {
+      "media_id": "mfTq-eT-Vi2A9-HSfowcPHvcWbqOV7_PTee7gylnEPpwjfJeHycaVZOLiy-lt1N9",
+      "published": false
+    }
+  }
+}
