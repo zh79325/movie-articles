@@ -1,0 +1,155 @@
+{
+  "wechat_app_id": "wx4b7dbfee857bdd31",
+  "account_name": "沙雕表情集合",
+  "title": "《叮！苏河湾来信》收视前三，切片却刷不到",
+  "digest": "《叮！苏河湾来信》卫视收视前三，切片却刷不到？这瓜我先蹲着不站队。",
+  "topic": "《叮！苏河湾来信》",
+  "sentiment": "neutral",
+  "session_id": "20270102_063018_639_tnk82b80",
+  "created_at": "2027-01-02 07:16:05",
+  "article_form": "news",
+  "word_count": 1045,
+  "image_count": 9,
+  "images": [
+    "img_e40a265883b8.png",
+    "img_ddbdfb16d356.png",
+    "img_5b427ea7072e.png",
+    "img_49da0f3ecb66.png",
+    "img_a9c416e4a0a6.png",
+    "img_b6253eab9506.png",
+    "img_7648ac029700.png",
+    "img_58c19b37410d.png",
+    "img_b62a20c96ad0.jpg"
+  ],
+  "cover_image": "img_7648ac029700.png",
+  "cover_images": [
+    "img_7648ac029700.png",
+    "img_58c19b37410d.png",
+    "img_b62a20c96ad0.jpg"
+  ],
+  "source_urls": [
+    "https://nw.eastday.com/bjzx/20261201/aa09f984e52a444dac5c72ae17e5693a.html",
+    "https://guan.media/news/detail_74821.html",
+    "https://k.sina.com.cn/article_3970126254_eca351ae00101eqx8.html",
+    "https://c.m.163.com/news/a/LD3AGH970517CSQT.html",
+    "https://www.jingan.gov.cn/rmtzx/003001/20261201/783b399a-d20c-4a73-98ce-9c82b69bf92c.html",
+    "http://www.shobserver.com/news/detail?id=1229634",
+    "https://guan.media/news/detail_74632.html",
+    "https://www.smg.cn/review/202612/0167713.html",
+    "http://news.qq.com/rain/a/20261130A0DTDZ00",
+    "https://www.sohu.com/a/1115446592_103685",
+    "https://view.inews.qq.com/k/20261130A0DTDZ00?no-redirect=1",
+    "https://feng.ifeng.com/c/8yV4mB1rwdB",
+    "https://www.shobserver.cn/staticsg/res/html/journal/detail.html?code=xmwb&date=2026-12-20&id=552358&page=12",
+    "https://k.sina.cn/article_2010666107_77d8547b02001lb8m.html",
+    "http://m.toutiao.com/group/7713956181085012531/",
+    "http://m.toutiao.com/group/7714205320553185833/",
+    "https://www.jfdaily.com.cn/wx/detail.do?id=1229634",
+    "http://www.shobserver.com/news/detail?id=1222827",
+    "http://news.qq.com/rain/a/20261016A0B85T00",
+    "http://www.shobserver.com/staticsg/res/html/journal/detail.html?code=xmwb&date=2026-12-20&id=552358&page=12",
+    "https://finance.sina.com.cn/jjxw/2026-12-13/doc-inkcxwxt3807855.shtml",
+    "http://news.qq.com/rain/a/20261216A0671N00",
+    "http://m.toutiao.com/group/7719705616511402546/",
+    "https://www.jfdaily.com/news/detail?id=1229634",
+    "https://h.xinhuaxmt.com/vh512/share/13400174",
+    "https://finance.sina.com.cn/jjxw/2026-12-13/doc-inkcxwxt3807855.shtml.md",
+    "http://caigou.smg.cn/review/mobile/news/202612/0167713.html",
+    "https://iwww.lmtw.com/mzw/content/detail/id/261192",
+    "https://m.weibo.cn/detail/5373899806082396",
+    "https://timeline.sohu.com/news/ODNvRgRI4v",
+    "https://m.weibo.cn/detail/5373802327836723",
+    "https://www.cavbd.cn/prod-api/profile/upload/2026/12/09/%E3%80%8A%E4%BC%9F%E5%A4%A7%E7%9A%84%E9%95%BF%E5%BE%81%E3%80%8B%E7%81%AB%E7%83%AD%E6%94%B6%E5%AE%98%EF%BC%8C%E3%80%8A%E5%A4%A9%E6%B6%AF%E5%85%B1%E6%AD%A4%E8%AF%97%E3%80%8B%E3%80%8A%E5%A4%9A%E5%96%9C%E4%B8%80%E5%AE%B6%E4%BA%BA%E3%80%8B%E3%80%8A%E8%B0%B7%E9%9B%A8%E3%80%8B%E7%AD%8911%E6%9C%88%E6%96%B0%E6%92%AD%E8%8A%82%E7%9B%AE%E7%82%B9%E7%87%83%E8%8D%A7%E5%B1%8F_20261209092040A594.pdf",
+    "https://m.weibo.cn/detail/5374155517329925",
+    "https://m.weibo.cn/detail/5373799696698951",
+    "https://m.weibo.cn/detail/5376693095378315",
+    "https://www.sohu.com/a/1114086049_122014422"
+  ],
+  "write_style": "根据素材写出来幽默风趣",
+  "ai_mode": "ai_model",
+  "has_ad": false,
+  "platform_assets": [
+    "toutiao",
+    "weitoutiao"
+  ],
+  "image_provenance": [
+    {
+      "page": "cover_wx",
+      "file": "/root/.openclaw/workspace/output/20270102_063018_639_tnk82b80/wx4b7dbfee857bdd31/magazine_img/cover_wx.png",
+      "source": "/root/.openclaw/workspace/output/20270102_063018_639_tnk82b80/downloads/describe_images/net_2.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "cover_toutiao",
+      "file": "/root/.openclaw/workspace/output/20270102_063018_639_tnk82b80/wx4b7dbfee857bdd31/magazine_img/cover_toutiao.png",
+      "source": "/root/.openclaw/workspace/output/20270102_063018_639_tnk82b80/downloads/describe_images/net_2.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_0",
+      "file": "/root/.openclaw/workspace/output/20270102_063018_639_tnk82b80/wx4b7dbfee857bdd31/magazine_img/slot_0.png",
+      "source": "/root/.openclaw/workspace/output/20270102_063018_639_tnk82b80/downloads/describe_images/net_12.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_1",
+      "file": "/root/.openclaw/workspace/output/20270102_063018_639_tnk82b80/wx4b7dbfee857bdd31/magazine_img/slot_1.png",
+      "source": "/root/.openclaw/workspace/output/20270102_063018_639_tnk82b80/downloads/describe_images/net_39.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_2",
+      "file": "/root/.openclaw/workspace/output/20270102_063018_639_tnk82b80/wx4b7dbfee857bdd31/magazine_img/slot_2.png",
+      "source": "/root/.openclaw/workspace/output/20270102_063018_639_tnk82b80/downloads/describe_images/net_20.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_3",
+      "file": "/root/.openclaw/workspace/output/20270102_063018_639_tnk82b80/wx4b7dbfee857bdd31/magazine_img/slot_3.png",
+      "source": "/root/.openclaw/workspace/output/20270102_063018_639_tnk82b80/downloads/describe_images/net_16.jpg",
+      "status": "magazine",
+      "attempts": 1,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_4",
+      "file": "/root/.openclaw/workspace/output/20270102_063018_639_tnk82b80/wx4b7dbfee857bdd31/magazine_img/slot_4.png",
+      "source": "/root/.openclaw/workspace/output/20270102_063018_639_tnk82b80/downloads/describe_images/net_6.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    },
+    {
+      "page": "slot_5",
+      "file": "/root/.openclaw/workspace/output/20270102_063018_639_tnk82b80/wx4b7dbfee857bdd31/magazine_img/slot_5.png",
+      "source": "/root/.openclaw/workspace/output/20270102_063018_639_tnk82b80/downloads/describe_images/net_8.jpg",
+      "status": "magazine",
+      "attempts": 2,
+      "issues": [],
+      "reused": false
+    }
+  ],
+  "wechat_draft": {
+    "news": {
+      "media_id": "mfTq-eT-Vi2A9-HSfowcPAArOzxxhz81NeDLCDNBwzH77fgK5j59nBz3RFptc6Ic",
+      "published": false
+    }
+  }
+}
